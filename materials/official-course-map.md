@@ -136,7 +136,7 @@ below is a mean over many independent blocks.
 
 **The mean tracks 16^d and the spread is enormous.** At difficulty 3 the measured range runs from
 40 attempts to 17,343, a factor of more than 400 around a mean of 4,115. At difficulty 4 it runs
-from 149 to 339,789. Mining is a draw in which the expected number of tickets is known and any
+from 149 to 339,789. Mining is a run of random draws: the expected number is known and any
 single draw is close to uninformative.
 
 **A claim NOT to make.** Do not present a single mining run as "the cost". The first run of this

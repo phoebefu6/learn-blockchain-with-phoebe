@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- social:start -->
-<meta name="description" content="Practitioner session 5 of 10. Rewriting block 2 of the Harbourgate register means re-mining blocks 2 through 5, four blocks, four independent draw draws. Drive reforge live, read the total attempts, and see why depth is what confirmations count.">
+<meta name="description" content="Practitioner session 5 of 10. Rewriting block 2 of the Harbourgate register means re-mining blocks 2 through 5, four blocks, four independent random draws. Drive reforge live, read the total attempts, and see why depth is what confirmations count.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Learn with Phoebe">
 <meta property="og:title" content="The cost of a rewrite - learn blockchain with phoebe">
@@ -15,7 +15,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="The cost of a rewrite - learn blockchain with phoebe">
-<meta name="twitter:description" content="Four blocks to redo, one draw draw each, and a total you cannot predict from the mean.">
+<meta name="twitter:description" content="Four blocks to redo, one random draw each, and a total you cannot predict from the mean.">
 <meta name="twitter:image" content="https://phoebefu6.github.io/learn-blockchain-with-phoebe/assets/og-cover.png">
 <!-- social:end -->
 <title>Practitioner session 5 · The cost of a rewrite - learn blockchain with phoebe</title>
@@ -35,7 +35,7 @@
   <div class="wrap">
     <div class="eyebrow">Learn Blockchain with Phoebe · Practitioner session 5 of 10</div>
     <h1>The cost of <span class="accent">a rewrite</span></h1>
-    <p class="sub">Two halves are waiting to be put together. Session 3 showed that an attacker who edits block 2 has to redo block 2 and everything after it, and that at difficulty 0 redoing it costs nothing at all. Session 4 attached a price to one block and showed that the price is a draw draw with a known mean and a wild spread. Tonight both arrive at once. Rewriting block 2 of the six block register means re-mining blocks 2, 3, 4 and 5, which is four blocks, which is four separate draws. Run it twice and you will not get the same answer.</p>
+    <p class="sub">Two halves are waiting to be put together. Session 3 showed that an attacker who edits block 2 has to redo block 2 and everything after it, and that at difficulty 0 redoing it costs nothing at all. Session 4 attached a price to one block and showed that the price is a random draw with a known mean and a wild spread. Tonight both arrive at once. Rewriting block 2 of the six block register means re-mining blocks 2, 3, 4 and 5, which is four blocks, which is four separate draws. Run it twice and you will not get the same answer.</p>
     <div class="chip-row">
       <span class="chip level">🟠 Working depth</span>
       <span class="chip audience">Engineers and data people</span>
@@ -98,7 +98,7 @@
     <p class="lede">Edit block 2 and block 2's own hash changes. Block 3 records the old one, so block 3 has to be rebuilt, which changes block 3's hash, so block 4 has to be rebuilt, and so on to the end. Blocks 0 and 1 are untouched because nothing above them moved. The register has six blocks, the edit is at index 2, and that makes the count 4.</p>
 
     <figure class="zoomable">
-      <svg viewBox="0 0 880 306" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The six block Harbourgate register drawn as six cards. Block 0 and block 1 are untouched with no work to redo. Block 2 has its entry edited and needs a fresh draw. Blocks 3, 4 and 5 each have their previous hash broken and each needs a fresh draw. A bracket spans blocks 2 to 5 and is labelled four blocks to re-mine, four independent draw draws. A bar beneath says the count is arithmetic and not random: it is the number of blocks from the edited one to the end of the register, and that every one of those four blocks pays a full draw at the chosen difficulty rather than a share of one.">
+      <svg viewBox="0 0 880 306" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The six block Harbourgate register drawn as six cards. Block 0 and block 1 are untouched with no work to redo. Block 2 has its entry edited and needs a fresh draw. Blocks 3, 4 and 5 each have their previous hash broken and each needs a fresh draw. A bracket spans blocks 2 to 5 and is labelled four blocks to re-mine, four independent random draws. A bar beneath says the count is arithmetic and not random: it is the number of blocks from the edited one to the end of the register, and that every one of those four blocks pays a full draw at the chosen difficulty rather than a share of one.">
         <style>
           .p5aH { font: 800 13px Inter, sans-serif; fill: #141C22; }
           .p5aM { font: 400 10px Inter, sans-serif; fill: #566670; }
@@ -156,10 +156,10 @@
         <line x1="302" y1="170" x2="866" y2="170" stroke="#B45309" stroke-width="1.8"></line>
         <line x1="302" y1="163" x2="302" y2="177" stroke="#B45309" stroke-width="1.8"></line>
         <line x1="866" y1="163" x2="866" y2="177" stroke="#B45309" stroke-width="1.8"></line>
-        <text class="p5aL" x="302" y="192">4 BLOCKS TO RE-MINE · 4 INDEPENDENT draw DRAWS</text>
+        <text class="p5aL" x="302" y="192">4 BLOCKS TO RE-MINE · 4 INDEPENDENT RANDOM DRAWS</text>
 
         <rect x="14" y="206" width="852" height="86" rx="10" fill="#FFFBEB" stroke="#B45309"></rect>
-        <text class="p5aK" x="30" y="230">The count is arithmetic. Only the price is a draw.</text>
+        <text class="p5aK" x="30" y="230">The count is arithmetic. Only the price is random.</text>
         <text class="p5aB" x="30" y="252">Six blocks in the register, the edit at index 2, so blocks 2, 3, 4 and 5 have to be produced again.</text>
         <text class="p5aM" x="30" y="272">Each of the four pays a full draw at the chosen difficulty. None of them gets a discount for being late in the queue.</text>
       </svg>
@@ -554,7 +554,7 @@ r.chain.length - 2</div>
       <button class="qopt" type="button">A · One, because only the edited block's hash changed and the others still verify against each other</button>
       <button class="qopt" type="button">B · Four, blocks 2 through 5, and the count is fixed arithmetic; only the price of each of those four is random</button>
       <button class="qopt" type="button">C · Six, because any edit invalidates the whole register including the blocks below the edit</button>
-      <p class="qwhy">An edit propagates upward through the prev field and never downward, so blocks 0 and 1 are untouched. Blocks 2, 3, 4 and 5 all have to be produced again, which is 4. That count comes from the position of the edit and the length of the register, and it is the one quantity tonight that is not a draw.</p>
+      <p class="qwhy">An edit propagates upward through the prev field and never downward, so blocks 0 and 1 are untouched. Blocks 2, 3, 4 and 5 all have to be produced again, which is 4. That count comes from the position of the edit and the length of the register, and it is the one quantity tonight that is not random.</p>
     </div>
 
     <div class="quiz-q" data-answer="2">

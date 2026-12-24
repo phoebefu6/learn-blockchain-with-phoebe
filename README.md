@@ -36,7 +36,7 @@ cross-checked against node's own `crypto` module on four further inputs.
   from an unrelated input**.
 - **Mining cost, as a mean with its trial count.** 16, 277, 4,115 and 74,190 attempts at
   difficulties 1 to 4, over 500, 300, 120 and 150 trials. The spread is the real finding: at
-  difficulty 3 the measured range runs from 40 to 17,343 attempts. Mining is a draw, and no
+  difficulty 3 the measured range runs from 40 to 17,343 attempts. Every attempt is a random draw, and no
   page here quotes a single run as "the cost".
 - **Merkle proofs.** Proof length is exactly log2 of the set size. At 1,024 records the proof is
   10 hashes, and every proof in the table was verified against its root.
